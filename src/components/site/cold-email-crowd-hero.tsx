@@ -727,15 +727,6 @@ export function ColdEmailCrowdHero({
           <a className="btn pri" href={`${base}/signup`}>
             Create an account
           </a>
-          {onShowDemo ? (
-            <button className="btn" type="button" onClick={onShowDemo}>
-              See how it works
-            </button>
-          ) : (
-            <a className="btn" href="#process">
-              See how it works
-            </a>
-          )}
         </div>
       </section>
       <div className="crowd" aria-hidden="true" />
